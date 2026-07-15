@@ -1,0 +1,13 @@
+【重要】ZIPのままGitHubへアップロードしないでください。
+
+1. ZIPを右クリック
+2. 「すべて展開」
+3. 展開後のフォルダを開く
+4. assets / data / .nojekyll / index.html / README.md をまとめてGitHubへドラッグ
+
+GitHubの最上位には次の5項目が見える状態が正解です。
+assets/
+data/
+.nojekyll
+index.html
+README.md
